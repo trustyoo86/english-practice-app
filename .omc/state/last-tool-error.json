@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"npm test 2>&1\",\"description\":\"TDD GREEN: 모든 테스트 실행\"}",
+  "error": "Exit code 1\n\n> test\n> jest\n\nFAIL src/app/api/auth/login/__tests__/route.test.ts\n  ● Test suite failed to run\n\n    \u001b[96msrc/app/api/auth/login/__tests__/route.test.ts\u001b[0m:\u001b[93m20\u001b[0m:\u001b[93m9\u001b[0m - \u001b[91merror\u001b[0m\u001b[90m TS2322: \u001b[0mType '{ id: number; username: string; password_hash: string; }' is not assignable to type 'Row & Iterable<Row>'.\n      Property '[Symbol.iterator]' is missing in type '{ id: number; username: string; password_hash: string; }' but required in type 'Iterable<Row>'.\n\n    \u001b[7m...",
+  "timestamp": "2026-06-23T14:44:11.380Z",
+  "retry_count": 1
+}

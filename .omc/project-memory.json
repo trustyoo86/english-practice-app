@@ -1,0 +1,143 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1782224526228,
+  "projectRoot": "/Users/ian/workspace/english-practice-app",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {},
+  "hotPaths": [
+    {
+      "path": "CONTEXT.md",
+      "accessCount": 2,
+      "lastAccessed": 1782225300072,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 2,
+      "lastAccessed": 1782225642181,
+      "type": "file"
+    },
+    {
+      "path": "jest.config.ts",
+      "accessCount": 2,
+      "lastAccessed": 1782225663238,
+      "type": "file"
+    },
+    {
+      "path": "tsconfig.json",
+      "accessCount": 2,
+      "lastAccessed": 1782225713626,
+      "type": "file"
+    },
+    {
+      "path": "src/lib/__tests__/db.test.ts",
+      "accessCount": 2,
+      "lastAccessed": 1782225726513,
+      "type": "file"
+    },
+    {
+      "path": "src/api/auth/__tests__/login.test.ts",
+      "accessCount": 2,
+      "lastAccessed": 1782225776860,
+      "type": "file"
+    },
+    {
+      "path": "src/lib/db.ts",
+      "accessCount": 2,
+      "lastAccessed": 1782225846927,
+      "type": "file"
+    },
+    {
+      "path": "src/app/api/auth/login/__tests__/route.test.ts",
+      "accessCount": 2,
+      "lastAccessed": 1782225857781,
+      "type": "file"
+    },
+    {
+      "path": "src/app/api/auth/login/route.ts",
+      "accessCount": 2,
+      "lastAccessed": 1782225994327,
+      "type": "file"
+    },
+    {
+      "path": "db/schema.sql",
+      "accessCount": 1,
+      "lastAccessed": 1782225586600,
+      "type": "file"
+    },
+    {
+      "path": ".env.local",
+      "accessCount": 1,
+      "lastAccessed": 1782225610622,
+      "type": "file"
+    },
+    {
+      "path": "src/lib/auth.ts",
+      "accessCount": 1,
+      "lastAccessed": 1782225785090,
+      "type": "file"
+    },
+    {
+      "path": "src/app/api/scripts/__tests__/route.test.ts",
+      "accessCount": 1,
+      "lastAccessed": 1782225884758,
+      "type": "file"
+    },
+    {
+      "path": "src/app/api/scripts/route.ts",
+      "accessCount": 1,
+      "lastAccessed": 1782225888385,
+      "type": "file"
+    },
+    {
+      "path": "src/app/api/scripts/%5Bid%5D/__tests__/route.test.ts",
+      "accessCount": 1,
+      "lastAccessed": 1782225943958,
+      "type": "file"
+    },
+    {
+      "path": "src/app/api/scripts/[id]/route.ts",
+      "accessCount": 1,
+      "lastAccessed": 1782225949074,
+      "type": "file"
+    },
+    {
+      "path": "src/lib/__tests__/validation.test.ts",
+      "accessCount": 1,
+      "lastAccessed": 1782225985324,
+      "type": "file"
+    },
+    {
+      "path": "src/lib/validation.ts",
+      "accessCount": 1,
+      "lastAccessed": 1782225988357,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
