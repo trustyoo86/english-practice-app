@@ -6,3 +6,5 @@ build/
 .next/
 .DS_Store
 *.log
+.omc/state/
+.omc/sessions/
